@@ -5,7 +5,7 @@ Welcome to the PrefabManager wiki!
 ### Introduction ###
 After spending some years in Game Industry, I realize managing prefabs and make them pool is a major and necessary module of each game. 
 
-As, instantiating and destroying calls are really expensive at runtime. So, due to this, it is better to pool instantiated objects and recycle them after use, for future.
+As instantiating and destroying calls are really expensive at runtime. So, due to this, it is better to pool instantiated objects and recycle them after use, for the future.
 
 ### Purpose ###
 In Unity projects, programmers have to instantiate and destroy various GameObjects at runtime like enemies, particles, powerups, health boxes etc. So, it is better to pool them and recycle them.
@@ -22,6 +22,8 @@ In Unity projects, programmers have to instantiate and destroy various GameObjec
 * Improve the performance of your game
 * Place prefabs anywhere in Assets/ and just place a reference in PrefabManager
 * Maintains hierarchy under PrefabManager
+* Show count of pool in the editor
+* Check for duplicate entries in the list and highlight with red background
 * Select when you want to create your pool on Awake, Start or Manually
 * Still you can update the data of the newly spawned objects
 * Easy to use, Plug n play
@@ -32,6 +34,7 @@ In Unity projects, programmers have to instantiate and destroy various GameObjec
 * Add enum against your prefab in PrefabType.cs
 * Add respective prefab reference in PrefabManager.prefab
 * Now, just drag PrefabManager.prefab to hierarchy view and call its public functions
+* [Update] Just maintain the asset file (PrefabData.asset)
 
 ![HowToUse-01.png](https://github.com/mohsinkhan26/PrefabManager/blob/Development/Screenshots/HowToUse-01.png)
 
@@ -47,13 +50,12 @@ In Unity projects, programmers have to instantiate and destroy various GameObjec
 * Drag PrefabManager.prefab in the first scene and it will persist
 
 ### TODO ###
-* Show count of pool in editor
-* Check for duplicate entries in list and highlight with red background
+* [ ] Do suggest/recommend new features
 
 ### Special Thanks ###
 
-* All the users who provide feedback and suggestions to improve
-* All the users who gave reviews on Asset store
+* All the users who provided feedback and suggestions to improve
+* All the users who gave reviews on the Asset store
 
 
 ## Thanks for your support! ##
