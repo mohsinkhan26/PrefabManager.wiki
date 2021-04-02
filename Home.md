@@ -12,7 +12,7 @@ In Unity projects, programmers have to instantiate and destroy various GameObjec
 
 ### Unity Asset Store Link ###
 
-[https://www.assetstore.unity3d.com/#!/content/96299](https://www.assetstore.unity3d.com/#!/content/96299)
+[http://u3d.as/UkT](http://u3d.as/UkT)
 
 ### Features ###
 * Easily pool GameObjects in your game
@@ -36,15 +36,15 @@ In Unity projects, programmers have to instantiate and destroy various GameObjec
 * Now, just drag PrefabManager.prefab to hierarchy view and call its public functions
 * [Update] Just maintain the asset file (PrefabData.asset)
 
-![HowToUse-01.png](https://github.com/mohsinkhan26/PrefabManager/blob/Development/Screenshots/HowToUse-01.png)
+![HowToUse-01.png](https://github.com/mohsinkhan26/PrefabManager/blob/master/Screenshots/HowToUse-01.png)
 
-![HowToUse-02.png](https://github.com/mohsinkhan26/PrefabManager/blob/Development/Screenshots/HowToUse-02.png)
+![HowToUse-02.png](https://github.com/mohsinkhan26/PrefabManager/blob/master/Screenshots/HowToUse-02.png)
 
-![HowToUse-03.png](https://github.com/mohsinkhan26/PrefabManager/blob/Development/Screenshots/HowToUse-03.png)
+![HowToUse-03.png](https://github.com/mohsinkhan26/PrefabManager/blob/master/Screenshots/HowToUse-03.png)
 
-![HowToUse-04.png](https://github.com/mohsinkhan26/PrefabManager/blob/Development/Screenshots/HowToUse-04.png)
+![HowToUse-04.png](https://github.com/mohsinkhan26/PrefabManager/blob/master/Screenshots/HowToUse-04.png)
 
-![HowToUse-05.png](https://github.com/mohsinkhan26/PrefabManager/blob/Development/Screenshots/HowToUse-05.png)
+![HowToUse-05.png](https://github.com/mohsinkhan26/PrefabManager/blob/master/Screenshots/HowToUse-05.png)
 
 ### Remember ###
 * Drag PrefabManager.prefab in the first scene and it will persist
